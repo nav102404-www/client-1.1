@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle studio emblem frame -->
+    <path
+        android:fillColor="#151D28"
+        android:strokeColor="#66B8FF3B"
+        android:strokeWidth="2.5"
+        android:pathData="M34,24 L74,24 Q84,24 84,34 L84,74 Q84,84 74,84 L34,84 Q24,84 24,74 L24,34 Q24,24 34,24 Z" />
+
+    <!-- Left Kinetic Pulse Bar (Short, Volt 75%) -->
+    <path
+        android:fillColor="#B8FF3B"
+        android:fillAlpha="0.72"
+        android:pathData="M35,54 L41,54 Q43,54 43,56 L43,70 Q43,72 41,72 L35,72 Q33,72 33,70 L33,56 Q33,54 35,54 Z" />
+
+    <!-- Center Kinetic Pulse Bar (Tall, Kinetic Volt 100%) -->
+    <path
+        android:fillColor="#B8FF3B"
+        android:pathData="M51,36 L57,36 Q59,36 59,38 L59,70 Q59,72 57,72 L51,72 Q49,72 49,70 L49,38 Q49,36 51,36 Z" />
+
+    <!-- Right Kinetic Pulse Bar (Medium, Electric Cyan) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M67,46 L73,46 Q75,46 75,48 L75,70 Q75,72 73,72 L67,72 Q65,72 65,70 L65,48 Q65,46 67,46 Z" />
+</vector>
